@@ -23,7 +23,7 @@ const AleX = {
     dataVisualisation: ["PowerBI", "Tableau"],
     devOps: ["Docker", "Docker Compose"],
     versionControl: ["Git", "Azure DevOps"],
-    askMeAbout: ["Data Engineering", "AI", "Data Science", "Software Development"],
+    askMeAbout: ["Data Engineering", "Data Science", "Software Development"],
     projects: {
         carbonFootprint: {
             projectName: ["Carbon footprint calculations in D-SIB"],
@@ -88,12 +88,6 @@ No Activity Tracked This Week
 
 💻 Operating System: 
 No Activity Tracked This Week
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-No AI Coding Activity Tracked This Week
 ```
 
 
