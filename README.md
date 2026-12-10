@@ -54,24 +54,26 @@ const AleX = {
 ```
 
 <!--START_SECTION:waka-->
+![Code Time](http://img.shields.io/badge/Code%20Time-591%20hrs%2019%20mins-blue?style=flat)
+
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                7 commits           █░░░░░░░░░░░░░░░░░░░░░░░░   03.89 % 
-🌆 Daytime                87 commits          ████████████░░░░░░░░░░░░░   48.33 % 
-🌃 Evening                74 commits          ██████████░░░░░░░░░░░░░░░   41.11 % 
-🌙 Night                  12 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.67 % 
+🌞 Morning                7 commits           █░░░░░░░░░░░░░░░░░░░░░░░░   03.87 % 
+🌆 Daytime                88 commits          ████████████░░░░░░░░░░░░░   48.62 % 
+🌃 Evening                74 commits          ██████████░░░░░░░░░░░░░░░   40.88 % 
+🌙 Night                  12 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.63 % 
 ```
 📅 **I'm Most Productive on Monday** 
 
 ```text
-Monday                   70 commits          ██████████░░░░░░░░░░░░░░░   38.89 % 
-Tuesday                  63 commits          █████████░░░░░░░░░░░░░░░░   35.00 % 
-Wednesday                12 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.67 % 
-Thursday                 5 commits           █░░░░░░░░░░░░░░░░░░░░░░░░   02.78 % 
-Friday                   24 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.33 % 
-Saturday                 2 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.11 % 
-Sunday                   4 commits           █░░░░░░░░░░░░░░░░░░░░░░░░   02.22 % 
+Monday                   70 commits          ██████████░░░░░░░░░░░░░░░   38.67 % 
+Tuesday                  63 commits          █████████░░░░░░░░░░░░░░░░   34.81 % 
+Wednesday                13 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.18 % 
+Thursday                 5 commits           █░░░░░░░░░░░░░░░░░░░░░░░░   02.76 % 
+Friday                   24 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.26 % 
+Saturday                 2 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.10 % 
+Sunday                   4 commits           █░░░░░░░░░░░░░░░░░░░░░░░░   02.21 % 
 ```
 
 
@@ -81,17 +83,41 @@ Sunday                   4 commits           █░░░░░░░░░░�
 🕑︎ Time Zone: Europe/Warsaw
 
 💬 Programming Languages: 
-No Activity Tracked This Week
+Other                    2 mins              ███████████████████████░░   90.57 % 
+Git Config               0 secs              ██░░░░░░░░░░░░░░░░░░░░░░░   09.43 % 
 
 🔥 Editors: 
-No Activity Tracked This Week
+Codex Vscode             1 min               █████████████████████░░░░   84.39 % 
+VS Code                  0 secs              ████░░░░░░░░░░░░░░░░░░░░░   15.61 % 
 
 💻 Operating System: 
-No Activity Tracked This Week
+Mac                      2 mins              █████████████████████████   100.00 % 
+```
+
+🤖 **AI Coding This Week** 
+
+```text
+⏱ AI Coding Time: 2 mins (100.0%)
+
+✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
+
+🔤 85,548 Input Tokens, 925 Output Tokens
+
+💵 $0.22 Estimated AI Cost This Week
+
+🧠 1 AI Sessions, 2 AI Prompts
+
+GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🔎 AI Coding Insights:
+🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
+📝 Concise Prompter — average 260 characters per prompt
+🔁 Iterative Prompter — average 2 prompts per session
+🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 09/12/2026 15:56:39 UTC
+ Last Updated on 10/12/2026 13:59:37 UTC
 <!--END_SECTION:waka-->
 
 NOTE: Top languages does not indicate my skill level or anything like that. It is just a metric of which languages have been hosted by me on GitHub based on the usage across repositories. There are others which I haven't put up on GitHub.
