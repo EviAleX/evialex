@@ -83,23 +83,44 @@ Sunday                   4 commits           █░░░░░░░░░░�
 🕑︎ Time Zone: Europe/Warsaw
 
 💬 Programming Languages: 
-No Activity Tracked This Week
+Other                    18 mins             ██████████████░░░░░░░░░░░   54.07 % 
+Python                   9 mins              ███████░░░░░░░░░░░░░░░░░░   26.28 % 
+JavaScript               4 mins              ███░░░░░░░░░░░░░░░░░░░░░░   13.37 % 
+Markdown                 2 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.22 % 
+Text                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
 
 🔥 Editors: 
-No Activity Tracked This Week
+VS Code                  22 mins             ████████████████░░░░░░░░░   63.22 % 
+Codex Vscode             12 mins             █████████░░░░░░░░░░░░░░░░   36.78 % 
 
 💻 Operating System: 
-No Activity Tracked This Week
+Mac                      34 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-No AI Coding Activity Tracked This Week
+⏱ AI Coding Time: 25 mins (71.74%)
+
+✍️ 0 lines written by AI, 67 lines written by hand (0.0% AI-written)
+
+🔤 148,943 Input Tokens, 2,650 Output Tokens
+
+💵 $0.58 Estimated AI Cost This Week
+
+🧠 1 AI Sessions, 11 AI Prompts
+
+GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🔎 AI Coding Insights:
+🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
+📝 Concise Prompter — average 257 characters per prompt
+🔁 Iterative Prompter — average 11 prompts per session
+🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 22/12/2026 06:14:59 UTC
+ Last Updated on 23/12/2026 05:37:13 UTC
 <!--END_SECTION:waka-->
 
 NOTE: Top languages does not indicate my skill level or anything like that. It is just a metric of which languages have been hosted by me on GitHub based on the usage across repositories. There are others which I haven't put up on GitHub.
